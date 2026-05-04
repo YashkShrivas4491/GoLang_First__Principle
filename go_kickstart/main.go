@@ -4,6 +4,8 @@ import (
 	"fmt"
 
 	func_Intro "golang_init/functions"
+
+	closure "golang_init/closure"
 )
 
 
@@ -20,6 +22,8 @@ func main() {
 	   arr := []int{1, 2, 3, 4, 5}
 
 	   fmt.Println("Sum of array is ", func_Intro.ArrayAdd(arr))
+
+	   closure.ClosureExample()
 
 }
 
