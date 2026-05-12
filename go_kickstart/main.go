@@ -6,6 +6,9 @@ import (
 	func_Intro "golang_init/functions"
 
 	closure "golang_init/closure"
+
+	expslice "golang_init/slicexp"
+	expstruct "golang_init/expstruct"
 )
 
 
@@ -25,5 +28,8 @@ func main() {
 
 	   closure.ClosureExample()
 
+	   expslice.SliceExample()
+	   
+	   expstruct.StructExample()
 }
 
